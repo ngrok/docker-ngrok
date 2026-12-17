@@ -1,19 +1,19 @@
 {
   "amd64": {
-    "url": "https://bin.ngrok.com/a/4e3NvbAtr9H/ngrok-v3-3.39.15-linux-amd64.zip",
-    "sha256": "59f92cbdf736f9b48aa0780447ee8db5356ec63d0e93363d5dfd09111a130246"
+    "url": "https://bin.ngrok.com/a/9vDifje9AuP/ngrok-v3-3.39.16-linux-amd64.zip",
+    "sha256": "9c097ee5993b823cca180ee3bfa8862d3370c8d7434116309a1d4c2c73033e8d"
   },
   "arm": {
-    "url": "https://bin.ngrok.com/a/9SoLNK273jn/ngrok-v3-3.39.15-linux-arm.zip",
-    "sha256": "5322f045b61b132322999d2c4085f88404c8049c89fa12a98cd1ebc6cbd8bca4"
+    "url": "https://bin.ngrok.com/a/84Bj91HpprR/ngrok-v3-3.39.16-linux-arm.zip",
+    "sha256": "b9012d7dc011a05ecbffadeebd84bdfe56cc23256b72ae301c02eefb10419d54"
   },
   "arm64": {
-    "url": "https://bin.ngrok.com/a/4izk9NYgoV9/ngrok-v3-3.39.15-linux-arm64.zip",
-    "sha256": "7665d03ad2243fa8223e3817f82f2f321c97675916fa4b6df0f5428d6c4c07e6"
+    "url": "https://bin.ngrok.com/a/iHaHp2443HW/ngrok-v3-3.39.16-linux-arm64.zip",
+    "sha256": "7d028fa10ef8eea416dbd6f3bfcc84a5a0f6188e72778fc7774a01209ca682dc"
   },
   "i386": {
-    "url": "https://bin.ngrok.com/a/dNntZm1VSPu/ngrok-v3-3.39.15-linux-386.zip",
-    "sha256": "07239ac8407382046ac93b31b60f7a8916b7ddc89cd0a9b025752e96bbaeafda"
+    "url": "https://bin.ngrok.com/a/3zLTzZ87cHX/ngrok-v3-3.39.16-linux-386.zip",
+    "sha256": "a8c69d1802873123af9b37e374d5df25cd43e672554b5cfb207cd9c8042c2184"
   },
-  "version": "3.39.15"
+  "version": "3.39.16"
 }
